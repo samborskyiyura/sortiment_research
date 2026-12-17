@@ -12,7 +12,6 @@ DELETE research.ArticleReference WHERE ScanId = @scan;
 DELETE research.Article          WHERE ScanId = @scan;
 DELETE research.Scan             WHERE ScanId = @scan;
 
-SET @sql = N'BULK INSERT research.Scan FROM ''' + @dir + N'scan.csv'' WITH (FORMAT=''CSV'', CODEPAGE=''65001'', FIRSTROW=2, KEEPNULLS);'; -- Spalte LoadedAt hat Default
 -- Für Tabellen mit berechneter/zusätzlicher Spalte über Staging laden:
 IF OBJECT_ID('tempdb..#ref') IS NOT NULL DROP TABLE #ref;
 CREATE TABLE #ref (ReferenceId nvarchar(40), Source nvarchar(20), ArticleNo nvarchar(40), RefClass nvarchar(7), Number nvarchar(60),
