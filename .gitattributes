@@ -1,0 +1,2 @@
+raw/**/*.xlsx filter= diff=
+*.csv text eol=lf
