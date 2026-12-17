@@ -1,10 +1,10 @@
 /* Abgleich Miessler <-> FFELD_TECDOC (nur lesend). ENTWURF.
    Idee: Ein Miessler-Artikel ist bei uns "abgedeckt", wenn mindestens eine seiner Referenznummern
    (NumberNorm) in dmm.ArticleReference bei einem UNSERER Artikel vorkommt (OE oder Cross).
-   @Supplier = eigene TecDoc-Datenlieferantennummer(n) – noch eintragen. */
+   @Supplier = eigene TecDoc-Datenlieferantennummer: 5362 (PROD); 276 = TEST. dmm.* enthält nur eigene Artikel. */
 DECLARE @scan nvarchar(60) = N'_gesamt';
 DECLARE @Supplier TABLE (SupplierNo int PRIMARY KEY);
--- INSERT @Supplier VALUES (<eigene SupplierNo>);
+INSERT @Supplier VALUES (5362);
 
 WITH treffer AS (
     SELECT r.ArticleNo AS MiesslerArticleNo, r.NumberNorm,

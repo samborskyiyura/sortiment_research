@@ -1,4 +1,5 @@
-/* CSV eines Scans laden. ENTWURF. Pfad anpassen (Ordner muss für den SQL-Server-Dienst lesbar sein).
+/* CSV eines Scans laden. ENTWURF – nur für sa: BULK INSERT braucht ADMINISTER BULK OPERATIONS und Dateizugriff des SQL-Server-Dienstes.
+   Normalweg: Laden per SqlBulkCopy von PC15 (siehe docs/AUDIT_PLAN.md). Pfad anpassen (Ordner muss für den SQL-Server-Dienst lesbar sein).
    CSV: UTF-8, Komma, Kopfzeile, Felder in Anführungszeichen bei Bedarf -> FORMAT='CSV', CODEPAGE='65001'. */
 SET XACT_ABORT ON;
 DECLARE @dir nvarchar(400) = N'\\SERVER\Share\sortiment_research\data\miessler\_gesamt\';

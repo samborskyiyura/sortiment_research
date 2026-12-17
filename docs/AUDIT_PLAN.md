@@ -26,7 +26,9 @@ und welche davon sich lohnen – bewertet nach **Fahrzeugdaten** und **Kundendat
    Ergebnis: Excel/Bericht für das Produktmanagement mit Top-Kandidaten und Begründung.
 
 ## Offene Punkte für den Lauf
-- Eigene TecDoc-`SupplierNo` für den Abgleich.
-- Freigabe für das Schema `research` in FFELD_TECDOC (oder separate DB).
+- Eigene TecDoc-`SupplierNo`: **5362** (PROD, 276 = TEST) – in `42` eingetragen. Achtung: `dmm.*` enthält nur eigene Artikel, OE → Fahrzeug für Lücken kommt aus den Miessler-Fahrzeugtexten.
+- Isolation: Schema `research` in FFELD_TECDOC (Rechte vorhanden, ein Löschskript) – empfohlen; separate DB nur bei dauerhaftem Research.
+- Laden: SqlBulkCopy von PC15 statt BULK INSERT (Serverrecht fehlt voraussichtlich).
+- Ausführlicher Plan (Russisch) im claude.ai-Projekt PIM: `claude/Sortiment_Audit_Plan.md`.
 - SAP-B1-Export (Kunden × OE-Nummer/Artikel × Menge/Umsatz, Anfragen/Angebote) – Format abstimmen.
 - Quelle für Fahrzeugbestand (KBA-Zahlen in `ref.VehicleKBA` vorhanden? sonst nur Typanzahl/Baujahr).
