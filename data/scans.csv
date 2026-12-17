@@ -1,2 +1,4 @@
 ScanId,Source,ScanAt,ExportAt,Filter,Articles,References,Linkages,NewInShop,RawFile
 2026-12-17_kompressor,MIESSLER,2026-12-17 17:20,2026-12-17 18:45,Kompressor,1038,17198,5156,20,Miessler_Katalog_2026-12-17_1845_Kompressor.xlsx
+2026-12-17_ventilblock,MIESSLER,2026-12-17 17:20,2026-12-17 18:53,Ventilblock,78,845,551,1,Miessler_Katalog_2026-12-17_1853_Ventilblock.xlsx
+2026-12-17_federbein,MIESSLER,2026-12-17 18:53,2026-12-17 21:03,Federbein,1732,50452,5821,5,Miessler_Katalog_2026-12-17_2103_Federbein.xlsx

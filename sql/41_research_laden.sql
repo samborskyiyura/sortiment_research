@@ -1,8 +1,8 @@
 /* CSV eines Scans laden. ENTWURF. Pfad anpassen (Ordner muss für den SQL-Server-Dienst lesbar sein).
    CSV: UTF-8, Komma, Kopfzeile, Felder in Anführungszeichen bei Bedarf -> FORMAT='CSV', CODEPAGE='65001'. */
 SET XACT_ABORT ON;
-DECLARE @dir nvarchar(400) = N'\\SERVER\Share\sortiment_research\data\miessler\2026-12-17_kompressor\';
-DECLARE @scan nvarchar(60) = N'2026-12-17_kompressor';
+DECLARE @dir nvarchar(400) = N'\\SERVER\Share\sortiment_research\data\miessler\_gesamt\';
+DECLARE @scan nvarchar(60) = N'_gesamt';
 DECLARE @sql nvarchar(max);
 
 BEGIN TRAN;

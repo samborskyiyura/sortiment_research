@@ -2,7 +2,7 @@
    Idee: Ein Miessler-Artikel ist bei uns "abgedeckt", wenn mindestens eine seiner Referenznummern
    (NumberNorm) in dmm.ArticleReference bei einem UNSERER Artikel vorkommt (OE oder Cross).
    @Supplier = eigene TecDoc-Datenlieferantennummer(n) – noch eintragen. */
-DECLARE @scan nvarchar(60) = N'2026-12-17_kompressor';
+DECLARE @scan nvarchar(60) = N'_gesamt';
 DECLARE @Supplier TABLE (SupplierNo int PRIMARY KEY);
 -- INSERT @Supplier VALUES (<eigene SupplierNo>);
 
