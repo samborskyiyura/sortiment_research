@@ -1,6 +1,6 @@
 # Audit-Lauf 18.12.2026 (live auf FFELD_TECDOC, PC15)
 
-Ergebnis: `results/2026-12-18/Sortiment_Audit_Miessler_2026-12-18.xlsx` (Blätter: Übersicht, Top-Gruppen (Lücken), Lücken, Prüfen (ähnlich), Reaktivieren, Abgedeckt, Alle Artikel).
+Ergebnis: `results/2026-12-18/Sortiment_Audit_Miessler_2026-12-18.xlsx` (Blätter: Übersicht, Diagramme (Abdeckung je GenArt/Marke), Top-Gruppen (Lücken), Lücken, Prüfen (ähnlich), Reaktivieren, Abgedeckt, Alle Artikel).
 
 ## Ablauf
 1. Schema `research` in FFELD_TECDOC (keine neue DB; Entfernen: `sql/99_research_entfernen.sql`).
@@ -31,3 +31,8 @@ SAP-Basis: 4 043 verkaufte Artikel, 132 Kunden, ≈ 4,12 Mio. € in 24 Monaten.
 - Fahrzeugzuordnung bei Modellen ohne Kennung (z. B. nur „Sprinter“) unsicher; Status 3 manuell prüfen.
 - Nur 3 Miessler-Filter (Kompressor, Ventilblock, Federbein) – Luftfedern/Stoßdämpfer/Sensoren nur soweit dort enthalten.
 - SQL-Definitionen der Audit-Objekte liegen im Schema `research` (Views `vw_MiStatus`, `vw_OeMatch`, `vw_SapOeMatch`, `vw_Export_*`, Tabellen `MiAudit`, `ModelSales`, `SapSales24` …).
+
+## Ergänzung 18.12.2026
+- Je Artikel die ersten 5 OE-/Referenznummern in Miessler-Reihenfolge (`OE 1`–`OE 5`) für die Übernahme in die DB.
+- `Preis Händler geschätzt` = Miessler-Preis / 2 (Formel, Annahme laut Vorgabe).
+- Blatt „Diagramme“: Abdeckung je Produktgruppe/GenArt und je Fahrzeugmarke (Top 15).
